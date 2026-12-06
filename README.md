@@ -17,12 +17,13 @@ Indian online shoppers routinely fall for "0% / No-Cost EMI" promotions and dece
 ---
 
 ## 📸 Screenshots
-| Landing Page (#AbHogaAsliHisab) | Forensic APR & CCPA Audit View |
-<img width="959" height="402" alt="image" src="https://github.com/user-attachments/assets/3549afc6-cddf-42da-8939-fc5a129b3f9b" />
-<img width="829" height="344" alt="image" src="https://github.com/user-attachments/assets/03b77d28-e7c3-4462-9170-2f0c712bf595" />
-<img width="783" height="367" alt="image" src="https://github.com/user-attachments/assets/b2683e1f-062f-4bef-a2c1-c10a1cfd8c4a" />
-<img width="959" height="416" alt="image" src="https://github.com/user-attachments/assets/d204e05f-5bb8-4cef-a224-b7b523801924" />
-
+<img width="1903" height="835" alt="image" src="https://github.com/user-attachments/assets/cd2a01b6-d8cc-4a40-bd2c-76f5c3ab3a21" />
+<img width="1919" height="840" alt="image" src="https://github.com/user-attachments/assets/4530fc52-0ed8-42c6-aef2-3c25b6c5139c" />
+<img width="1906" height="818" alt="image" src="https://github.com/user-attachments/assets/4b696d3b-22c2-4cf0-9470-0607e9c1b424" />
+<img width="1893" height="825" alt="image" src="https://github.com/user-attachments/assets/72d408e1-10b7-4c85-9fc6-eb22ea8f446c" />
+<img width="1916" height="889" alt="image" src="https://github.com/user-attachments/assets/f6282a0c-973f-4bbf-8421-5151343ce823" />
+<img width="1919" height="839" alt="image" src="https://github.com/user-attachments/assets/5dfe2dcd-6a3f-47a2-a347-2e6629814dae" />
+<img width="1917" height="825" alt="image" src="https://github.com/user-attachments/assets/f1668588-102a-4ba1-bbf5-50b28a51a25f" />
 
 ---
 
