@@ -1,7 +1,7 @@
 # 🛡️ CheckMate (#AbHogaAsliHisab)
 > *A "No-Cost EMI" Truth Calculator & CCPA Dark Pattern Auditor for Indian Consumers*
 
-🔗 *Live Demo:* https://site-cad463cd6e0748129f63863af4a85b71.freebuff.page/ 
+🔗 *Live Demo:* satyam-kumar.embarko.app
 
 ---
 
@@ -37,8 +37,8 @@ Indian online shoppers routinely fall for "0% / No-Cost EMI" promotions and dece
 ## 🚀 How to Run Locally
 ```bash
 # 1. Clone the repository
-git clone https://github.com/SK007009/CheckMate-MVP.git
-cd CheckMate-MVP
+git clone https://github.com/SK007009/hack4hack_submission.git
+cd hack4hack_submission
 
 # 2. Install dependencies
 npm install
